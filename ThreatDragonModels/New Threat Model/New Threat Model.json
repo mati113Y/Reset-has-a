@@ -943,6 +943,76 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Sprawdzenie poprawności",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Sprawdzenie poprawności"
+            ],
+            "id": "f4736527-67f5-45b8-bb6e-be83c9e693a7",
+            "source": {
+              "x": 820,
+              "y": 40
+            },
+            "target": {
+              "cell": "9a8aeb88-0681-446f-aa68-d187fc8885f6",
+              "port": "8525a3fb-de33-403d-9132-5d4448d88446"
+            },
+            "vertices": [
+              {
+                "x": 840,
+                "y": 33
+              },
+              {
+                "x": 890,
+                "y": 33
+              },
+              {
+                "x": 930,
+                "y": 70
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
+          },
+          {
             "position": {
               "x": 420,
               "y": 280
@@ -1308,7 +1378,7 @@
           },
           {
             "position": {
-              "x": 710,
+              "x": 690,
               "y": 15
             },
             "size": {
