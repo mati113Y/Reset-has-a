@@ -1215,6 +1215,52 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Pomyślny reset",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Pomyślny reset"
+            ],
+            "id": "f23cf7bc-63a7-4c41-9d7f-cd739a2dcdb2",
+            "source": {
+              "x": 520,
+              "y": 325
+            },
+            "target": {
+              "cell": "1308908f-797f-41e9-812d-f21f8873e37b",
+              "port": "5e46564f-20b7-4896-8b92-44d2adec336b"
+            }
+          },
+          {
             "position": {
               "x": 420,
               "y": 280
