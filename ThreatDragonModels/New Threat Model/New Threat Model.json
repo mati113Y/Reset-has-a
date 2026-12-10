@@ -887,6 +887,62 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Przekazanie tokenu do weryfikacji",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Przekazanie tokenu do weryfikacji"
+            ],
+            "id": "e227f90c-fbd7-45a6-b3ce-05f33cefcf41",
+            "source": {
+              "x": 520,
+              "y": 455
+            },
+            "target": {
+              "cell": "4b47f9ca-f291-499b-8af7-64c7d0ff2860",
+              "port": "c814e160-721e-4e4e-b570-766adb77ec37"
+            },
+            "vertices": [
+              {
+                "x": 970,
+                "y": 560
+              },
+              {
+                "x": 1130,
+                "y": 80
+              }
+            ]
+          },
+          {
             "position": {
               "x": 420,
               "y": 280
