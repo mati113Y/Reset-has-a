@@ -1013,6 +1013,52 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Nowe hasło",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Nowe hasło"
+            ],
+            "id": "02bbe870-b2dc-4d43-a3eb-23b2a640ee8e",
+            "source": {
+              "x": 205,
+              "y": 235
+            },
+            "target": {
+              "cell": "1308908f-797f-41e9-812d-f21f8873e37b",
+              "port": "18e9a891-27b5-4157-bca0-6218a38638e5"
+            }
+          },
+          {
             "position": {
               "x": 420,
               "y": 280
