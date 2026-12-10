@@ -1049,6 +1049,66 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Przesłanie nowego hasła ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Przesłanie nowego hasła "
+            ],
+            "id": "d143f070-cca1-4d00-9c7c-45031bbe6530",
+            "source": {
+              "x": 390,
+              "y": 170
+            },
+            "target": {
+              "cell": "7f9d8192-a567-4162-a795-fe129d85498d",
+              "port": "1695ff1e-e75b-4904-b296-715db417879d"
+            },
+            "vertices": [
+              {
+                "x": 340,
+                "y": 450
+              },
+              {
+                "x": 360,
+                "y": 490
+              },
+              {
+                "x": 430,
+                "y": 490
+              }
+            ]
+          },
+          {
             "position": {
               "x": 420,
               "y": 280
