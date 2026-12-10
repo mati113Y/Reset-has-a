@@ -1109,6 +1109,66 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Przekazanie danych do zmiany hasła",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Przekazanie danych do zmiany hasła"
+            ],
+            "id": "3879d1ee-fe65-4d9b-b801-cbd2d337bc88",
+            "source": {
+              "x": 476,
+              "y": 455
+            },
+            "target": {
+              "x": 820,
+              "y": 30
+            },
+            "vertices": [
+              {
+                "x": 1190,
+                "y": 530
+              },
+              {
+                "x": 1290,
+                "y": 420
+              },
+              {
+                "x": 1210,
+                "y": 100
+              }
+            ]
+          },
+          {
             "position": {
               "x": 420,
               "y": 280
